@@ -10,7 +10,3 @@
 |[Freeway frog](./Files/Connect4.zip)| A Frogger type game. This project contains the source code from "Machine Language For The Absolute Beginner " (not included)|ZX-Spectrum 48k|  
 |[Demo_Libzx](./Files/Demo_libzx.zip)| A set of freely usable Z80 routines with testing programs by Sebastian Mihai|ZX-Spectrum 48k| 
 
-
-[hoi](Test.png)
-
-![hoi](Test.png)
