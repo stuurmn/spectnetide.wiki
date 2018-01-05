@@ -1,4 +1,4 @@
-## To help you get started you will find here some projects you can download and immediately run.
+## To help you get started you will find here some projects you can download and immediately run...
 
 
 *For more information see the Readme.txt included within the project*
